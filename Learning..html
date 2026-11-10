@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+
+
+      <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+
+        :root{
+            --background-color:#0a0a0b;
+            --card-color:#131316;
+            --maintext-color:#f4f4f5;
+            --smalltext-color:#a1a1aa;
+            --neon-color:#00b4d8;
+            --border-color:#2a2a30;
+            --text-font:"Space Grotesk", sans-serif;
+        }
+
+        span{
+            color: var(--neon-color);
+        }
+
+        body{
+            background-color: var(--background-color);
+        }
+        section{    padding: 56px 20px 80px;
+        margin: 0px 240px;
+    }
+
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            width: 100%;
+            height: 65.6px;
+            border-bottom: solid 1px var(--smalltext-color) ;
+            padding: 0px 60px;
+            background-color: #0a0a0bd9;
+            position: sticky;
+            background: linear-gradient(to right, #00b4d8, #0a0a0b84, #0a0a0b84, #00b4d8);
+                z-index: 99;
+        backdrop-filter: blur(10px);
+        top: 0px;
+    
+        }
+        .navbar-left{
+            color:var(--maintext-color) ;
+            font-size:25px ;
+            font-weight: 600;
+            font-family: var(--text-font);
+            
+        }
+        .navbar-right{
+            display: flex;
+            gap: 20px;
+        }
+    
+        #navbar-right-a{
+            color: var(--smalltext-color);
+            font-size: 16px;
+            margin: 6px 12px;
+            font-family: var(--text-font);
+            text-decoration: none;
+            font-weight: 550;
+            position: relative;
+        }
+        #navbar-right-b{
+            color: var(--neon-color);
+            font-size: 16px;
+            margin: 6px 15px;
+            font-family: var(--text-font);
+            text-decoration: none;
+            font-weight: 550;       
+            position: relative;     
+            
+        }
+
+         #navbar-right-a::after{ 
+            content: "";
+           position: absolute;
+           width: 0;
+           height: 2px;
+           background-color:var(--neon-color);
+           bottom: -5px;
+           left: 0;
+           transition: width 0.4s ease-in-out;
+        }
+        #navbar-right-b::after{
+            content: "";
+           position: absolute;
+           width: 99%;
+           height: 2px;
+           background-color:var(--neon-color);
+           bottom: -5px;
+           left: 0;
+           transition: width 0.4s ease-in-out;
+        }
+ 
+        #navbar-right-a:hover::after{ 
+             width: 99%;    
+        }
+        
+        #navbar-right-a:hover{
+            color:white;
+            font-style: italic;
+        }
+
+        /* herosection */
+        
+                .herosection-sticker{
+            
+        }
+        #herosection-sticker-p{
+            background-color: var(--neon-color);
+            width: 236px;
+            height: 37px;
+            border: 1px solid;
+            border-radius: 8px;
+            text-align: center;
+            font-family: var(--text-font);
+            font-size: 13.6px;
+            padding: 7px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 4px 4px 0px white;
+            border-style:none ;
+            rotate: -3deg;
+            font-weight:bolder;
+        }
+        #herosection-sticker-p:hover{
+          transform: rotate(4deg) scale(1.1); 
+
+        }
+        .about-head{
+
+    }
+    .about-head-p{
+        font-size: 80px ;
+        font-family: var(--text-font);
+        margin: 22px 0px;
+        font-weight: 700;
+        color: var(--maintext-color);
+    }
+    .about-text{
+
+    }
+    .about-text-p{
+        font-family: var(--text-font);
+        font-size: 18.4px;
+        color: var(--smalltext-color);
+        margin:18.4px 0px;
+        font-weight: 600;
+    }
+
+
+    .learningpath-div{
+        margin: 36px 0px 0px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .learningpath-div-1{
+        border: solid 1px var(--border-color);
+        padding: 24px;
+        border-radius:15px ;
+        display: flex;
+        gap: 20px;
+        height: 156px;
+        background: var(--card-color);
+    }
+    .learningpath-div-1-left{
+    
+    }
+    .learningpath-div-1-left-p{
+        border: solid 1px var(--border-color);
+        border-radius: 100%;
+        color: var(--maintext-color);
+        font-size: 16px;
+        font-weight: 700;
+        width: 52px;
+        height: 52px;
+        text-align: center;
+        padding: 15px;
+        font-family: var(--text-font);
+        
+    }
+    .learningpath-div-1-right-head-p{
+        font-family: var(--text-font);
+        font-size: 20.8px;
+        color: var(--maintext-color);
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+    .learningpath-div-1-right-text-p{
+        font-family: var(--text-font);
+        font-size: 16px;
+        color: var(--smalltext-color);
+        font-weight: 550;
+    }
+    .learningpath-div-1-right-box-p{
+        font-family: var(--text-font);
+        font-size: 12px;
+        color: var(--background-color);
+        font-weight: 700;
+        background: var(--neon-color);
+        border: solid;
+        border-radius: 20px;
+        margin: 10px 0px 0px;
+        padding: 7px 12px;
+        width: 103px;
+        height: 35px;
+    }
+    .learningpath-div-1:hover{
+        translate: 0px -5px;
+        border: var(--neon-color) solid 1px;
+        box-shadow: 0px 4px 20px var(--neon-color);
+    }
+
+
+    
+    .learningpath-div-2{
+        border: solid 1px var(--border-color);
+        padding: 24px;
+        border-radius:15px ;
+        display: flex;
+        gap: 20px;
+        height: 156px;
+        background: var(--card-color);
+    }
+    .learningpath-div-2-left{
+    
+    }
+    .learningpath-div-2-left-p{
+        border: solid 1px var(--border-color);
+        border-radius: 100%;
+        color: var(--maintext-color);
+        font-size: 16px;
+        font-weight: 700;
+        width: 52px;
+        height: 52px;
+        text-align: center;
+        padding: 15px;
+        font-family: var(--text-font);
+        
+    }
+    .learningpath-div-2-right-head-p{
+        font-family: var(--text-font);
+        font-size: 20.8px;
+        color: var(--maintext-color);
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+    .learningpath-div-2-right-text-p{
+        font-family: var(--text-font);
+        font-size: 16px;
+        color: var(--smalltext-color);
+        font-weight: 550;
+    }
+    .learningpath-div-2-right-box-p{
+        font-family: var(--text-font);
+        font-size: 12px;
+        color: var(--background-color);
+        font-weight: 700;
+        background: var(--neon-color);
+        border: solid;
+        border-radius: 20px;
+        margin: 10px 0px 0px;
+        padding: 7px 12px;
+        width: 103px;
+        height: 35px;
+    }
+    .learningpath-div-2:hover{
+        translate: 0px -5px;
+        border: var(--neon-color) solid 1px;
+        box-shadow: 0px 4px 20px var(--neon-color)   ;
+    }
+
+
+    .learningpath-div-3{
+        border: solid 1px var(--border-color);
+        padding: 24px;
+        border-radius:15px ;
+        display: flex;
+        gap: 20px;
+        height: 156px;
+        background: var(--card-color);
+    }
+    .learningpath-div-3-left{
+    
+    }
+    .learningpath-div-3-left-p{
+        border: solid 1px var(--border-color);
+        border-radius: 100%;
+        color: var(--maintext-color);
+        font-size: 16px;
+        font-weight: 700;
+        width: 52px;
+        height: 52px;
+        text-align: center;
+        padding: 15px;
+        font-family: var(--text-font);
+        
+    }
+    .learningpath-div-3-right-head-p{
+        font-family: var(--text-font);
+        font-size: 20.8px;
+        color: var(--maintext-color);
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+    .learningpath-div-3-right-text-p{
+        font-family: var(--text-font);
+        font-size: 16px;
+        color: var(--smalltext-color);
+        font-weight: 550;
+    }
+    .learningpath-div-3-right-box-p{
+        font-family: var(--text-font);
+        font-size: 12px;
+        color: var(--neon-color);
+        font-weight: 700;
+        background: var(--card-color);
+        border: solid var(--neon-color) 1px;
+        border-radius: 20px;
+        margin: 10px 0px 0px;
+        padding: 8px 13px;
+        width: 103px;
+        height: 35px;
+    }
+    .learningpath-div-3:hover{
+        translate: 0px -5px;
+        border: var(--neon-color) solid 1px;
+        box-shadow: 0px 4px 20px var(--neon-color);
+    }
+
+
+
+    .learningpath-div-4{
+        border: solid 1px var(--border-color);
+        padding: 24px;
+        border-radius:15px ;
+        display: flex;
+        gap: 20px;
+        height: 156px;
+        background: var(--card-color);
+    }
+    .learningpath-div-4-left{
+    
+    }
+    .learningpath-div-4-left-p{
+        border: solid 1px var(--border-color);
+        border-radius: 100%;
+        color: var(--maintext-color);
+        font-size: 16px;
+        font-weight: 700;
+        width: 52px;
+        height: 52px;
+        text-align: center;
+        padding: 15px;
+        font-family: var(--text-font);
+        
+    }
+    .learningpath-div-4-right-head-p{
+        font-family: var(--text-font);
+        font-size: 20.8px;
+        color: var(--maintext-color);
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+    .learningpath-div-4-right-text-p{
+        font-family: var(--text-font);
+        font-size: 16px;
+        color: var(--smalltext-color);
+        font-weight: 550;
+    }
+    .learningpath-div-4-right-box-p{
+        font-family: var(--text-font);
+        font-size: 12px;
+        color: var(--smalltext-color);
+        font-weight: 700;
+        background: var(--card-color);
+        border: solid var(--border-color)  1px;
+        border-radius: 20px;
+        margin: 10px 0px 0px;
+        padding: 9px 15px;
+        width: 85px;
+        height: 35px;
+    }
+    .learningpath-div-4:hover{
+        translate: 0px -5px;
+        border: var(--neon-color) solid 1px;
+        box-shadow: 0px 4px 20px var(--neon-color);
+    }
+
+
+
+    .covered-box{
+        display: flex;
+        gap: 20px;
+        margin: 36px 0px 0px;
+    }
+    .covered-head{
+        font-family: var(--text-font);
+        font-weight: 700;
+        margin: 72px 0px 0px;
+        font-size: 27.2px;
+        color: var(--maintext-color);
+    }
+    .covered-box1{
+        border: solid 1px var(--border-color);
+        background-color: var(--card-color);
+        padding: 24px;
+        width: 320px;
+        height: 230px;
+        border-radius: 20px;
+    }
+    .covered-box1-headp{
+        color: var(--maintext-color);
+        font-size: 20.8px;
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin: 0px 0px 8px;
+    }
+    .covered-box1-textp{
+        color: var(--smalltext-color);
+        font-weight: 550;
+        font-size: 16px;
+        margin: 14px 0px 0px ;
+        font-family: var(--text-font);
+
+    }
+    .covered-box2{
+        border: solid 1px var(--border-color);
+        background-color: var(--card-color);
+        padding: 24px;
+        width: 320px;
+        height: 230px;
+        border-radius: 20px;
+    }
+    .covered-box2-headp{
+        color: var(--maintext-color);
+        font-size: 20.8px;
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin: 0px 0px 8px;
+    }
+    .covered-box2-textp{
+        color: var(--smalltext-color);
+        font-weight: 550;
+        font-size: 16px;
+        margin: 14px 0px 0px ;
+        font-family: var(--text-font);
+
+    }
+    .covered-box3{
+        border: solid 1px var(--border-color);
+        background-color: var(--card-color);
+        padding: 24px;
+        width: 320px;
+        height: 230px;
+        border-radius: 20px;
+    }
+    .covered-box3-headp{
+        color: var(--maintext-color);
+        font-size: 20.8px;
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin: 0px 0px 8px;
+    }
+    .covered-box3-textp{
+        color: var(--smalltext-color);
+        font-weight: 550;
+        font-size: 16px;
+        margin: 14px 0px 0px ;
+        font-family: var(--text-font);
+
+    }
+    .covered-box2:hover{
+                    translate:0px -5px;
+           box-shadow: 0px 4px 20px var(--neon-color);
+           outline: 1px solid var(--neon-color);
+    }  
+    .covered-box1:hover{
+                    translate:0px -5px;
+           box-shadow: 0px 4px 20px var(--neon-color);
+           outline: 1px solid var(--neon-color);
+    }
+    .covered-box3:hover{
+                    translate:0px -5px;
+           box-shadow: 0px 4px 20px var(--neon-color);
+           outline: 1px solid var(--neon-color);
+    }
+
+
+    .goal-p{
+        font-family: var(--text-font);
+        font-size: 27.2px;
+        color: var(--maintext-color);
+        margin: 72px 0px 0px;
+        font-weight: 700;        
+    }
+    .goal-box{
+        display: flex;
+        gap: 20px;
+        margin-top: 36px;
+
+    }
+    .goal-box1{
+        padding: 24px;
+        border: solid 1px var(--border-color);
+        background: var(--card-color);
+        border-radius: 20px;
+        width: 320px;
+        height: 148px;
+    }
+    .goal-box1-headp{
+        color: var(--maintext-color);
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin: 0px 0px 8px ;
+        font-size: 20.8px;
+    }
+    .goal-box1-textp{
+        color: var(--smalltext-color);
+        font-size: 16px;
+        font-weight: 550;
+        line-height: 30px;
+        font-family: var(--text-font);
+    }
+    .goal-box2{
+        padding: 24px;
+        border: solid 1px var(--border-color);
+        background: var(--card-color);
+        border-radius: 20px;
+        width: 320px;
+        height: 148px;
+    }
+    .goal-box2-headp{
+        color: var(--maintext-color);
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin: 0px 0px 8px ;
+        font-size: 20.8px;
+    }
+    .goal-box2-textp{
+        color: var(--smalltext-color);
+        font-size: 16px;
+        font-weight: 550;
+        line-height: 30px;
+        font-family: var(--text-font);
+    }
+    .goal-box3{
+        padding: 24px;
+        border: solid 1px var(--border-color);
+        background: var(--card-color);
+        border-radius: 20px;
+        width: 320px;
+        height: 148px;
+    }
+    .goal-box3-headp{
+        color: var(--maintext-color);
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin: 0px 0px 8px ;
+        font-size: 20.8px;
+    }
+    .goal-box3-textp{
+        color: var(--smalltext-color);
+        font-size: 16px;
+        font-weight: 550;
+        line-height: 30px;
+        font-family: var(--text-font);
+    }
+    .goal-box1:hover{
+                    translate:0px -5px;
+           box-shadow: 0px 4px 20px var(--neon-color);
+           outline: 1px solid var(--neon-color);
+    }
+    .goal-box2:hover{
+                    translate:0px -5px;
+           box-shadow: 0px 4px 20px var(--neon-color);
+           outline: 1px solid var(--neon-color);
+    }
+    .goal-box3:hover{
+                    translate:0px -5px;
+           box-shadow: 0px 4px 20px var(--neon-color);
+           outline: 1px solid var(--neon-color);
+    }
+
+
+
+
+
+        #footer{
+            padding: 26px;
+            font-family: var(--text-font);
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--smalltext-color);
+        }
+        footer{
+            text-align: center;
+            width: 100%;
+        }
+
+        @media(max-width:330px){
+                      section {
+        padding: 36px 0px 80px;
+        margin: 0px 20px;
+    }
+
+            .navbar{
+            display: block;
+            text-align: center;
+            width: 100%;
+            height: 100px;
+            border-bottom: solid 1px var(--smalltext-color) ;
+            padding: 0px 0px;
+            
+            position: sticky;
+            top: 0px;
+            background: linear-gradient(to right, #00b4d8, #0a0a0b84, #0a0a0b84, #00b4d8);
+            z-index: 99;
+        backdrop-filter: blur(10px);
+    
+        }
+        .navbar-left{
+            color:var(--maintext-color) ;
+            font-size:25px ;
+            font-weight: 700;
+            font-family: var(--text-font);
+            
+        }
+        .navbar-right{
+            display: block;
+    
+        }
+    
+        #navbar-right-a{
+            color: var(--smalltext-color);
+            font-size: 16px;
+            margin: 10px 12px;
+            font-family: var(--text-font);
+            text-decoration: none;
+            font-weight: 550;
+            position: relative;
+            
+            
+    
+        }
+        #navbar-right-b{
+            color: var(--neon-color);
+            font-size: 16px;
+            margin: 6px 15px;
+            font-family: var(--text-font);
+            text-decoration: none;
+            font-weight: 550;       
+            position: relative;     
+            
+        }
+
+         #navbar-right-a::after{ 
+            content: "";
+           position: absolute;
+           width: 0;
+           height: 2px;
+           background-color:var(--neon-color);
+           bottom: -5px;
+           left: 0;
+           transition: width 0.4s ease-in-out;
+        }
+        #navbar-right-b::after{
+            content: "";
+           position:     absolute;
+           width: 99%;
+           height: 2px;
+           background-color:var(--neon-color);
+           bottom: -5px;
+           left: 0;
+           transition: width 0.4s ease-in-out;
+        }
+ 
+        #navbar-right-a:hover::after{ 
+             width: 99%;    
+        }
+        
+        #navbar-right-a:hover{
+            color:white;
+            font-style: italic;
+        }
+
+
+    .herosection-sticker {}
+
+    #herosection-sticker-p {
+        background-color: var(--neon-color);
+        width: 156px;
+        height: 37px;
+        border: 1px solid;
+        border-radius: 8px;
+        text-align: center;
+        font-family: var(--text-font);
+        font-size: 13.6px;
+        padding: 7px 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 4px 4px 0px white;
+        border-style: none;
+        rotate: -3deg;
+        font-weight: bolder;
+    }
+
+    #herosection-sticker-p:hover {
+        transform: rotate(4deg) scale(1.1);
+
+    }
+
+    .about-head {}
+
+    .about-head-p {
+        font-size: 50px;
+        font-family: var(--text-font);
+        margin: 22px 0px;
+        font-weight: 700;
+        color: var(--maintext-color);
+    }
+
+    .about-text {}
+
+    .about-text-p {
+        font-family: var(--text-font);
+        font-size: 18.4px;
+        color: var(--smalltext-color);
+        margin: 18.4px 0px;
+        font-weight: 600;
+    }
+
+
+    .learningpath-div{
+        margin: 36px 0px 0px;
+        display: ;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .learningpath-div-1{
+        border: solid 1px var(--border-color);
+        padding: 24px;
+        border-radius:15px ;
+        display: flex;
+        gap: 20px;
+        height: 186px;
+        background: var(--card-color);
+    }
+    .learningpath-div-1-left{
+    
+    }
+    .learningpath-div-1-left-p{
+        border: solid 1px var(--border-color);
+        border-radius: 100%;
+        color: var(--maintext-color);
+        font-size: 16px;
+        font-weight: 700;
+        width: 52px;
+        height: 52px;
+        text-align: center;
+        padding: 15px;
+        font-family: var(--text-font);
+        
+    }
+    .learningpath-div-1-right-head-p{
+        font-family: var(--text-font);
+        font-size: 20.8px;
+        color: var(--maintext-color);
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+    .learningpath-div-1-right-text-p{
+        font-family: var(--text-font);
+        font-size: 16px;
+        color: var(--smalltext-color);
+        font-weight: 550;
+    }
+    .learningpath-div-1-right-box-p{
+        font-family: var(--text-font);
+        font-size: 12px;
+        color: var(--background-color);
+        font-weight: 700;
+        background: var(--neon-color);
+        border: solid;
+        border-radius: 20px;
+        margin: 10px 0px 0px;
+        padding: 7px 12px;
+        width: 103px;
+        height: 35px;
+    }
+    .learningpath-div-1:hover{
+        translate: 0px -5px;
+        border: var(--neon-color) solid 1px;
+        box-shadow: 0px 4px 20px var(--neon-color);
+    }
+
+
+    
+    .learningpath-div-2{
+        border: solid 1px var(--border-color);
+        padding: 24px;
+        border-radius:15px ;
+        display: flex;
+        gap: 20px;
+        height: 186px;
+        background: var(--card-color);
+    }
+    .learningpath-div-2-left{
+    
+    }
+    .learningpath-div-2-left-p{
+        border: solid 1px var(--border-color);
+        border-radius: 100%;
+        color: var(--maintext-color);
+        font-size: 16px;
+        font-weight: 700;
+        width: 52px;
+        height: 52px;
+        text-align: center;
+        padding: 15px;
+        font-family: var(--text-font);
+        
+    }
+    .learningpath-div-2-right-head-p{
+        font-family: var(--text-font);
+        font-size: 20.8px;
+        color: var(--maintext-color);
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+    .learningpath-div-2-right-text-p{
+        font-family: var(--text-font);
+        font-size: 16px;
+        color: var(--smalltext-color);
+        font-weight: 550;
+    }
+    .learningpath-div-2-right-box-p{
+        font-family: var(--text-font);
+        font-size: 12px;
+        color: var(--background-color);
+        font-weight: 700;
+        background: var(--neon-color);
+        border: solid;
+        border-radius: 20px;
+        margin: 10px 0px 0px;
+        padding: 7px 12px;
+        width: 103px;
+        height: 35px;
+    }
+    .learningpath-div-2:hover{
+        translate: 0px -5px;
+        border: var(--neon-color) solid 1px;
+        box-shadow: 0px 4px 20px var(--neon-color)   ;
+    }
+
+
+    .learningpath-div-3{
+        border: solid 1px var(--border-color);
+        padding: 24px;
+        border-radius:15px ;
+        display: flex;
+        gap: 20px;
+        height: 186px;
+        background: var(--card-color);
+    }
+    .learningpath-div-3-left{
+    
+    }
+    .learningpath-div-3-left-p{
+        border: solid 1px var(--border-color);
+        border-radius: 100%;
+        color: var(--maintext-color);
+        font-size: 16px;
+        font-weight: 700;
+        width: 52px;
+        height: 52px;
+        text-align: center;
+        padding: 15px;
+        font-family: var(--text-font);
+        
+    }
+    .learningpath-div-3-right-head-p{
+        font-family: var(--text-font);
+        font-size: 20.8px;
+        color: var(--maintext-color);
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+    .learningpath-div-3-right-text-p{
+        font-family: var(--text-font);
+        font-size: 16px;
+        color: var(--smalltext-color);
+        font-weight: 550;
+    }
+    .learningpath-div-3-right-box-p{
+        font-family: var(--text-font);
+        font-size: 12px;
+        color: var(--neon-color);
+        font-weight: 700;
+        background: var(--card-color);
+        border: solid var(--neon-color) 1px;
+        border-radius: 20px;
+        margin: 10px 0px 0px;
+        padding: 8px 13px;
+        width: 103px;
+        height: 35px;
+    }
+    .learningpath-div-3:hover{
+        translate: 0px -5px;
+        border: var(--neon-color) solid 1px;
+        box-shadow: 0px 4px 20px var(--neon-color);
+    }
+
+
+
+    .learningpath-div-4{
+        border: solid 1px var(--border-color);
+        padding: 24px;
+        border-radius:15px ;
+        display: flex;
+        gap: 20px;
+        height: 206px;
+        background: var(--card-color);
+    }
+    .learningpath-div-4-left{
+    
+    }
+    .learningpath-div-4-left-p{
+        border: solid 1px var(--border-color);
+        border-radius: 100%;
+        color: var(--maintext-color);
+        font-size: 16px;
+        font-weight: 700;
+        width: 52px;
+        height: 52px;
+        text-align: center;
+        padding: 15px;
+        font-family: var(--text-font);
+        
+    }
+    .learningpath-div-4-right-head-p{
+        font-family: var(--text-font);
+        font-size: 20.8px;
+        color: var(--maintext-color);
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+    .learningpath-div-4-right-text-p{
+        font-family: var(--text-font);
+        font-size: 16px;
+        color: var(--smalltext-color);
+        font-weight: 550;
+    }
+    .learningpath-div-4-right-box-p{
+        font-family: var(--text-font);
+        font-size: 12px;
+        color: var(--smalltext-color);
+        font-weight: 700;
+        background: var(--card-color);
+        border: solid var(--border-color)  1px;
+        border-radius: 20px;
+        margin: 10px 0px 0px;
+        padding: 9px 15px;
+        width: 85px;
+        height: 35px;
+    }
+    .learningpath-div-4:hover{
+        translate: 0px -5px;
+        border: var(--neon-color) solid 1px;
+        box-shadow: 0px 4px 20px var(--neon-color);
+    }
+
+
+
+    .covered-box{
+        display: block;
+        margin: 36px 0px 0px;
+    }
+    .covered-head{
+        font-family: var(--text-font);
+        font-weight: 700;
+        margin: 72px 0px 0px;
+        font-size: 27.2px;
+        color: var(--maintext-color);
+    }
+    .covered-box1{
+        border: solid 1px var(--border-color);
+        background-color: var(--card-color);
+        padding: 24px;
+        width: 100%;
+        height: 260px;
+        border-radius: 20px;
+        ;
+    }
+    .covered-box1-headp{
+        color: var(--maintext-color);
+        font-size: 20.8px;
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin: 0px 0px 8px;
+    }
+    .covered-box1-textp{
+        color: var(--smalltext-color);
+        font-weight: 550;
+        font-size: 16px;
+        margin: 14px 0px 0px ;
+        font-family: var(--text-font);
+
+    }
+    .covered-box2{
+        border: solid 1px var(--border-color);
+        background-color: var(--card-color);
+        padding: 24px;
+        width: 100%;
+        height: 260px;
+        border-radius: 20px;
+        margin-top: 20px
+    }
+    .covered-box2-headp{
+        color: var(--maintext-color);
+        font-size: 20.8px;
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin: 0px 0px 8px;
+    }
+    .covered-box2-textp{
+        color: var(--smalltext-color);
+        font-weight: 550;
+        font-size: 16px;
+        margin: 14px 0px 0px ;
+        font-family: var(--text-font);
+
+    }
+    .covered-box3{
+        border: solid 1px var(--border-color);
+        background-color: var(--card-color);
+        padding: 24px;
+        width: 100%;
+        height: 260px;
+        border-radius: 20px;
+        margin-top: 20px;
+    }
+    .covered-box3-headp{
+        color: var(--maintext-color);
+        font-size: 20.8px;
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin: 0px 0px 8px;
+    }
+    .covered-box3-textp{
+        color: var(--smalltext-color);
+        font-weight: 550;
+        font-size: 16px;
+        margin: 14px 0px 0px ;
+        font-family: var(--text-font);
+
+    }
+    .covered-box2:hover{
+                    translate:0px -5px;
+           box-shadow: 0px 4px 20px var(--neon-color);
+           outline: 1px solid var(--neon-color);
+    }  
+    .covered-box1:hover{
+                    translate:0px -5px;
+           box-shadow: 0px 4px 20px var(--neon-color);
+           outline: 1px solid var(--neon-color);
+    }
+    .covered-box3:hover{
+                    translate:0px -5px;
+           box-shadow: 0px 4px 20px var(--neon-color);
+           outline: 1px solid var(--neon-color);
+    }
+
+
+    .goal-p{
+        font-family: var(--text-font);
+        font-size: 27.2px;
+        color: var(--maintext-color);
+        margin: 72px 0px 0px;
+        font-weight: 700;        
+    }
+    .goal-box{
+        display: block;
+        margin-top: 36px;
+
+    }
+    .goal-box1{
+        padding: 24px;
+        border: solid 1px var(--border-color);
+        background: var(--card-color);
+        border-radius: 20px;
+        width: 100%;
+        height: 158px;
+    }
+    .goal-box1-headp{
+        color: var(--maintext-color);
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin: 0px 0px 8px ;
+        font-size: 20.8px;
+    }
+    .goal-box1-textp{
+        color: var(--smalltext-color);
+        font-size: 16px;
+        font-weight: 550;
+        line-height: 30px;
+        font-family: var(--text-font);
+    }
+    .goal-box2{
+        padding: 24px;
+        border: solid 1px var(--border-color);
+        background: var(--card-color);
+        border-radius: 20px;
+        width: 100%;
+        height: 175px;
+        margin-top: 20px;
+    }
+    .goal-box2-headp{
+        color: var(--maintext-color);
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin: 0px 0px 8px ;
+        font-size: 20.8px;
+    }
+    .goal-box2-textp{
+        color: var(--smalltext-color);
+        font-size: 16px;
+        font-weight: 550;
+        line-height: 30px;
+        font-family: var(--text-font);
+    }
+    .goal-box3{
+        padding: 24px;
+        border: solid 1px var(--border-color);
+        background: var(--card-color);
+        border-radius: 20px;
+        width: 320px;
+        height: 148px;
+    }
+    .goal-box3-headp{
+        color: var(--maintext-color);
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin: 0px 0px 8px ;
+        font-size: 20.8px;
+    }
+    .goal-box3-textp{
+        color: var(--smalltext-color);
+        font-size: 16px;
+        font-weight: 550;
+        line-height: 30px;
+        font-family: var(--text-font);
+    }
+    .goal-box1:hover{
+                    translate:0px -5px;
+           box-shadow: 0px 4px 20px var(--neon-color);
+           outline: 1px solid var(--neon-color);
+    }
+    .goal-box2:hover{
+                    translate:0px -5px;
+           box-shadow: 0px 4px 20px var(--neon-color);
+           outline: 1px solid var(--neon-color);
+    }
+    .goal-box3:hover{
+                    translate:0px -5px;
+           box-shadow: 0px 4px 20px var(--neon-color);
+           outline: 1px solid var(--neon-color);
+    }
+
+
+
+
+
+        #footer{
+            padding: 26px;
+            font-family: var(--text-font);
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--smalltext-color);
+        }
+        footer{
+            text-align: center;
+            width: 100%;
+        } 
+        }
+       </style>
+<body>
+    <div class="navbar">
+            <div class="navbar-left">
+                <p id="navbar-left-p" >HS <span style="vertical-align: -3px ; margin-left: -3px;">&bull;</span> </p>
+            </div>
+            <div class="navbar-right">
+                <a id="navbar-right-a" href="index.html">Home </a>
+                <a id="navbar-right-a" href="About.html">About </a>
+                <a id="navbar-right-b" href="#">Learning </a>
+                <a id="navbar-right-a" href="Assignments.html">Assignment </a>         
+                <a id="navbar-right-a" href="Contact.html">Contact </a>         
+            </div>
+        </div>
+
+                  <!-- learning path -->
+<section>
+          <div class="herosection-sticker">
+                <p id="herosection-sticker-p">WEB DEVELOPMENT STUDENT</p>
+            </div>
+            <div class="about-head">
+            <p class="about-head-p">MY LEARNING <span>PATH</span></p>
+        </div>
+        <div class="about-text">
+            <p class="about-text-p">A step-by-step journey through the Modern Web Application <br> Development course.</p>
+        </div>
+                
+
+        <div class="learningpath-div">
+            <div class="learningpath-div-1">
+                <div class="learningpath-div-1-left">
+                    <p class="learningpath-div-1-left-p">01</p>
+                </div>
+                <div class="learningpath-div-1-right">
+                    <p class="learningpath-div-1-right-head-p">HTML</p>
+                    <p class="learningpath-div-1-right-text-p">Page structure, forms, tables and semantic markup.</p>
+                    <p class="learningpath-div-1-right-box-p">COMPLELTED</p>
+                </div>
+            </div>
+
+            <div class="learningpath-div-2">
+                <div class="learningpath-div-2-left">
+                    <p class="learningpath-div-2-left-p">02</p>
+                </div>
+                <div class="learningpath-div-2-right">
+                    <p class="learningpath-div-2-right-head-p">CSS</p>
+                    <p class="learningpath-div-2-right-text-p">Styling, layouts, transitions and responsive design.</p>
+                    <p class="learningpath-div-2-right-box-p">COMPLELTED</p>
+                </div>
+            </div>
+
+            <div class="learningpath-div-3">
+                <div class="learningpath-div-3-left">
+                    <p class="learningpath-div-3-left-p">03</p>
+                </div>
+                <div class="learningpath-div-3-right">
+                    <p class="learningpath-div-3-right-head-p">JavaScript</p>
+                    <p class="learningpath-div-3-right-text-p">Interactivity, logic and working with the DOM.</p>
+                    <p class="learningpath-div-3-right-box-p">COMPLELTED</p>
+                </div>
+            </div>
+
+            <div class="learningpath-div-4">
+                <div class="learningpath-div-4-left">
+                    <p class="learningpath-div-4-left-p">04</p>
+                </div>
+                <div class="learningpath-div-4-right">
+                    <p class="learningpath-div-4-right-head-p">More modern web tools</p>
+                    <p class="learningpath-div-4-right-text-p">The rest of the course, covered as I get there.</p>
+                    <p class="learningpath-div-4-right-box-p">PLANNED</p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="covered">
+            <p class="covered-head">WHAT I'VE <span>COVERED</span></p>
+        <div class="covered-box">
+            <div class="covered-box1">
+                <p class="covered-box1-headp">HTML</p>
+                <p class="covered-box1-textp"><span>&rarr;</span>Page structure and headings</p>
+                <p class="covered-box1-textp"><span>&rarr;</span>Links, images and lists</p>
+                <p class="covered-box1-textp"><span>&rarr;</span>Tables and forms</p>
+                <p class="covered-box1-textp"><span>&rarr;</span>Semantic tags</p>
+            </div>
+            <div class="covered-box2">
+                <p class="covered-box2-headp">CSS</p>
+                <p class="covered-box2-textp"><span>&rarr;</span>Selectors and colors</p>
+                <p class="covered-box2-textp"><span>&rarr;</span>Box model and spacing</p>
+                <p class="covered-box2-textp"><span>&rarr;</span>Flexbox layouts</p>
+                <p class="covered-box2-textp"><span>&rarr;</span>Hover effects and transitions</p>
+            </div>
+            <div class="covered-box3">
+                <p class="covered-box3-headp">JavaScript (in progress)</p>
+                <p class="covered-box3-textp"><span>&rarr;</span>Variables and functions</p>
+                <p class="covered-box3-textp"><span>&rarr;</span>The DOM and events</p>
+                <p class="covered-box3-textp"><span>&rarr;</span>Small interactive projects</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="goal">
+            <p class="goal-p">MY <span>GOALS</span></p>
+            <div class="goal-box">
+                <div class="goal-box1">
+                    <p class="goal-box1-headp">Short term</p>
+                    <p class="goal-box1-textp">Get comfortable with JavaScript <br> and polish my assignments.</p>
+                </div>
+                <div class="goal-box2">
+                    <p class="goal-box2-headp">Next</p>
+                    <p class="goal-box2-textp">Build interactive projects with  <br>JavaScript. </p>
+                </div>
+                <div class="goal-box2">
+                    <p class="goal-box2-headp">Long term</p>
+                    <p class="goal-box2-textp">Become a frontend developer  <br> building modern web applications.</p>
+                </div>
+            </div>
+        </div>
+
+</section>
+        <footer>
+            <hr>
+            <p id="footer"> · © 2026 Hijazi Shahid · </p>
+        </footer>
+</body>
+</html>

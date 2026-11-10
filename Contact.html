@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+
+<style>
+    * {
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+    }
+
+    :root {
+        --background-color: #0a0a0b;
+        --card-color: #131316;
+        --maintext-color: #f4f4f5;
+        --smalltext-color: #a1a1aa;
+        --neon-color: #00b4d8;
+        --border-color: #2a2a30;
+        --text-font: "Space Grotesk", sans-serif;
+    }
+
+    span {
+        color: var(--neon-color);
+    }
+
+    body {
+        background-color: var(--background-color);
+    }
+
+    section {
+        padding: 56px 20px 80px;
+        margin: 0px 240px;
+    }
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+        height: 65.6px;
+        border-bottom: solid 1px var(--smalltext-color);
+        padding: 0px 60px;
+        background-color: #0a0a0bd9;
+        position: sticky;
+        background: linear-gradient(to right, #00b4d8, #0a0a0b84, #0a0a0b84, #00b4d8);
+        z-index: 99;
+        backdrop-filter: blur(10px);
+        top: 0px;
+    }
+
+    .navbar-left {
+        color: var(--maintext-color);
+        font-size: 25px;
+        font-weight: 600;
+        font-family: var(--text-font);
+
+    }
+
+    .navbar-right {
+        display: flex;
+        gap: 20px;
+    }
+
+    #navbar-right-a {
+        color: var(--smalltext-color);
+        font-size: 16px;
+        margin: 6px 12px;
+        font-family: var(--text-font);
+        text-decoration: none;
+        font-weight: 550;
+        position: relative;
+    }
+
+    #navbar-right-b {
+        color: var(--neon-color);
+        font-size: 16px;
+        margin: 6px 15px;
+        font-family: var(--text-font);
+        text-decoration: none;
+        font-weight: 550;
+        position: relative;
+
+    }
+
+    #navbar-right-a::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        background-color: var(--neon-color);
+        bottom: -5px;
+        left: 0;
+        transition: width 0.4s ease-in-out;
+    }
+
+    #navbar-right-b::after {
+        content: "";
+        position: absolute;
+        width: 99%;
+        height: 2px;
+        background-color: var(--neon-color);
+        bottom: -5px;
+        left: 0;
+        transition: width 0.4s ease-in-out;
+    }
+
+    #navbar-right-a:hover::after {
+        width: 99%;
+    }
+
+    #navbar-right-a:hover {
+        color: white;
+        font-style: italic;
+    }
+
+
+    .herosection-sticker {}
+
+    #herosection-sticker-p {
+        background-color: var(--neon-color);
+        width: 106px;
+        height: 37px;
+        border: 1px solid;
+        border-radius: 8px;
+        text-align: center;
+        font-family: var(--text-font);
+        font-size: 13.6px;
+        padding: 7px 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 4px 4px 0px white;
+        border-style: none;
+        rotate: -3deg;
+        font-weight: bolder;
+    }
+
+    #herosection-sticker-p:hover {
+        transform: rotate(4deg) scale(1.1);
+
+    }
+
+    .about-head {}
+
+    .about-head-p {
+        font-size: 80px;
+        font-family: var(--text-font);
+        margin: 22px 0px;
+        font-weight: 700;
+        color: var(--maintext-color);
+    }
+
+    .about-text {}
+
+    .about-text-p {
+        font-family: var(--text-font);
+        font-size: 18.4px;
+        color: var(--smalltext-color);
+        margin: 18.4px 0px;
+        font-weight: 600;
+    }
+
+    .btn {
+        width: ;
+        height: ;
+        background: var(--neon-color);
+        color: var(--background-color);
+        font-family: var(--text-font);
+        font-size: 16px;
+        padding: 16px 30px;
+        border: 4px solid transparent;
+        border-radius: 10px;
+        font-weight: 700;
+    }
+
+    .button {
+        color: var(--background-color);
+    }
+
+    .btn:hover {
+        translate: 0px -3px;
+        box-shadow: 0px 5px 20px var(--neon-color);
+        outline: 4px solid var(--neon-color);
+    }
+
+    /* cards */
+
+    .card {
+        display: flex;
+        gap: 20px;
+        margin: 36px 0px 0px;
+    }
+
+    .card1,
+    .card2 {
+        border: solid 1px var(--border-color);
+        border-radius: 20px;
+        padding: 24px;
+        width: 490px;
+        height: 193px;
+        background: var(--card-color);
+    }
+
+    .card1-headp,
+    .card2-headp {
+        color: var(--maintext-color);
+        font-size: 20px;
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin-bottom: 15px;
+    }
+
+    .card1-textp {
+        color: var(--smalltext-color);
+        font-size: 16px;
+        font-weight: 550;
+        font-family: var(--text-font);
+    }
+
+    .card2-textp {
+        color: var(--smalltext-color);
+        font-size: 16px;
+        font-weight: 550;
+        font-family: var(--text-font);
+        margin-top: 14px;
+    }
+
+    .card1:hover {
+        translate: 0px -5px;
+        box-shadow: 0px 4px 20px var(--neon-color);
+        outline: 1px solid var(--neon-color);
+    }
+
+    .card2:hover {
+        translate: 0px -5px;
+        box-shadow: 0px 4px 20px var(--neon-color);
+        outline: 1px solid var(--neon-color);
+    }
+
+    .btn2 {
+        width: 320.6px;
+        height: ;
+        background: var(--neon-color);
+        color: var(--background-color);
+        font-family: var(--text-font);
+        font-size: 20px;
+        padding: 16px 30px;
+        border: 4px solid transparent;
+        border-radius: 10px;
+        font-weight: 700;
+        margin-top: 20px ;
+        margin-right: 10px;
+    }
+
+    .button2 {
+        color: var(--background-color);
+        display: inline;
+        
+    }
+
+    .btn2:hover {
+        translate: 0px -3px;
+        box-shadow: 0px 5px 20px var(--neon-color);
+        outline: 4px solid var(--neon-color);
+    }
+    .btn3 {
+        width: 320.6px;
+        height: ;
+        background: var(--neon-color);
+        color: var(--background-color);
+        font-family: var(--text-font);
+        font-size: 20px;
+        padding: 16px 30px;
+        border: 4px solid transparent;
+        border-radius: 10px;
+        font-weight: 700;
+        margin-right: 10px;
+    }
+
+    .button3 {
+        color: var(--background-color);
+        display: inline;
+    }
+
+    .btn3:hover {
+        translate: 0px -3px;
+        box-shadow: 0px 5px 20px var(--neon-color);
+        outline: 4px solid var(--neon-color);
+    }
+    .btn4 {
+
+        width: 320.6px;
+        height: ;
+        background: var(--neon-color);
+        color: var(--background-color);
+        font-family: var(--text-font);
+        font-size: 20px;
+        padding: 16px 30px;
+        border: 4px solid transparent;
+        border-radius: 10px;
+        font-weight: 700;
+    }
+
+    .button4 {
+        color: var(--background-color);
+        display: inline;
+    }
+
+    .btn4:hover {
+        translate: 0px -3px;
+        box-shadow: 0px 5px 20px var(--neon-color);
+        outline: 4px solid var(--neon-color);
+    }
+
+
+    #footer {
+        padding: 26px;
+        font-family: var(--text-font);
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--smalltext-color);
+    }
+
+    footer {
+        text-align: center;
+        width: 100%;
+    }
+
+               /* responsive */
+
+    @media(max-width:330px){
+          section {
+        padding: 36px 0px 80px;
+        margin: 0px 20px;
+    }
+
+            .navbar{
+            display: block;
+            text-align: center;
+            width: 100%;
+            height: 100px;
+            border-bottom: solid 1px var(--smalltext-color) ;
+            padding: 0px 0px;
+            
+            position: sticky;
+            top: 0px;
+            background: linear-gradient(to right, #00b4d8, #0a0a0b84, #0a0a0b84, #00b4d8);
+            z-index: 99;
+        backdrop-filter: blur(10px);
+    
+        }
+        .navbar-left{
+            color:var(--maintext-color) ;
+            font-size:25px ;
+            font-weight: 700;
+            font-family: var(--text-font);
+            
+        }
+        .navbar-right{
+            display: block;
+    
+        }
+    
+        #navbar-right-a{
+            color: var(--smalltext-color);
+            font-size: 16px;
+            margin: 10px 12px;
+            font-family: var(--text-font);
+            text-decoration: none;
+            font-weight: 550;
+            position: relative;
+            
+            
+    
+        }
+        #navbar-right-b{
+            color: var(--neon-color);
+            font-size: 16px;
+            margin: 6px 15px;
+            font-family: var(--text-font);
+            text-decoration: none;
+            font-weight: 550;       
+            position: relative;     
+            
+        }
+
+         #navbar-right-a::after{ 
+            content: "";
+           position: absolute;
+           width: 0;
+           height: 2px;
+           background-color:var(--neon-color);
+           bottom: -5px;
+           left: 0;
+           transition: width 0.4s ease-in-out;
+        }
+        #navbar-right-b::after{
+            content: "";
+           position:     absolute;
+           width: 99%;
+           height: 2px;
+           background-color:var(--neon-color);
+           bottom: -5px;
+           left: 0;
+           transition: width 0.4s ease-in-out;
+        }
+ 
+        #navbar-right-a:hover::after{ 
+             width: 99%;    
+        }
+        
+        #navbar-right-a:hover{
+            color:white;
+            font-style: italic;
+        }
+
+
+    .herosection-sticker {}
+
+    #herosection-sticker-p {
+        background-color: var(--neon-color);
+        width: 106px;
+        height: 37px;
+        border: 1px solid;
+        border-radius: 8px;
+        text-align: center;
+        font-family: var(--text-font);
+        font-size: 13.6px;
+        padding: 7px 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 4px 4px 0px white;
+        border-style: none;
+        rotate: -3deg;
+        font-weight: bolder;
+    }
+
+    #herosection-sticker-p:hover {
+        transform: rotate(4deg) scale(1.1);
+
+    }
+
+    .about-head {}
+
+    .about-head-p {
+        font-size: 50px;
+        font-family: var(--text-font);
+        margin: 22px 0px;
+        font-weight: 700;
+        color: var(--maintext-color);
+    }
+
+    .about-text {}
+
+    .about-text-p {
+        font-family: var(--text-font);
+        font-size: 18.4px;
+        color: var(--smalltext-color);
+        margin: 18.4px 0px;
+        font-weight: 600;
+    }
+
+    .btn {
+        width: ;
+        height: ;
+        background: var(--neon-color);
+        color: var(--background-color);
+        font-family: var(--text-font);
+        font-size: 14px;
+        padding: 16px 15px;
+        border: 4px solid transparent;
+        border-radius: 10px;
+        font-weight: 700;
+    }
+
+    .button {
+        color: var(--background-color);
+    }
+
+    .btn:hover {
+        translate: 0px -3px;
+        box-shadow: 0px 5px 20px var(--neon-color);
+        outline: 4px solid var(--neon-color);
+    }
+
+    /* cards */
+
+    .card {
+        display: block;
+        margin: 56px 0px 0px;
+    }
+
+    .card1,
+    .card2 {
+        border: solid 1px var(--border-color);
+        border-radius: 20px;
+        padding: 24px;
+        width: 100%;
+        height: 213px;
+        background: var(--card-color);
+        margin-top: 20px;
+    }
+
+    .card1-headp,
+    .card2-headp {
+        color: var(--maintext-color);
+        font-size: 20px;
+        font-weight: 700;
+        font-family: var(--text-font);
+        margin-bottom: 15px;
+    }
+
+    .card1-textp {
+        color: var(--smalltext-color);
+        font-size: 16px;
+        font-weight: 550;
+        font-family: var(--text-font);
+    }
+
+    .card2-textp {
+        color: var(--smalltext-color);
+        font-size: 16px;
+        font-weight: 550;
+        font-family: var(--text-font);
+        margin-top: 14px;
+    }
+
+    .card1:hover {
+        translate: 0px -5px;
+        box-shadow: 0px 4px 20px var(--neon-color);
+        outline: 1px solid var(--neon-color);
+    }
+
+    .card2:hover {
+        translate: 0px -5px;
+        box-shadow: 0px 4px 20px var(--neon-color);
+        outline: 1px solid var(--neon-color);
+    }
+
+    .btn2 {
+        width: 100%;
+        height: ;
+        background: var(--neon-color);
+        color: var(--background-color);
+        font-family: var(--text-font);
+        font-size: 20px;
+        padding: 16px 30px;
+        border: 4px solid transparent;
+        border-radius: 10px;
+        font-weight: 700;
+        margin-top: 40px ;
+        margin-right: 10px;
+        
+    }
+
+    .button2 {
+        color: var(--background-color);
+        display: inline;
+
+        
+    }
+
+    .btn2:hover {
+        translate: 0px -3px;
+        box-shadow: 0px 5px 20px var(--neon-color);
+        outline: 4px solid var(--neon-color);
+    }
+    .btn3 {
+        width: 100%;
+        height: ;
+        background: var(--neon-color);
+        color: var(--background-color);
+        font-family: var(--text-font);
+        font-size: 20px;
+        padding: 16px 30px;
+        border: 4px solid transparent;
+        border-radius: 10px;
+        font-weight: 700;
+        margin-right: 10px;
+        margin-top: 10px;
+    }
+
+    .button3 {
+        color: var(--background-color);
+        display: inline;
+    }
+
+    .btn3:hover {
+        translate: 0px -3px;
+        box-shadow: 0px 5px 20px var(--neon-color);
+        outline: 4px solid var(--neon-color);
+    }
+    .btn4 {
+
+        width: 100%;
+        height: ;
+        background: var(--neon-color);
+        color: var(--background-color);
+        font-family: var(--text-font);
+        font-size: 20px;
+        padding: 16px 30px;
+        border: 4px solid transparent;
+        border-radius: 10px;
+        font-weight: 700;
+        margin-top: 10px;
+    }
+
+    .button4 {
+        color: var(--background-color);
+        display: inline;
+    }
+
+    .btn4:hover {
+        translate: 0px -3px;
+        box-shadow: 0px 5px 20px var(--neon-color);
+        outline: 4px solid var(--neon-color);
+    }
+
+
+    #footer {
+        padding: 26px;
+        font-family: var(--text-font);
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--smalltext-color);
+    }
+
+    footer {
+        text-align: center;
+        width: 100%;
+    }
+    }           
+</style>
+
+<body>
+    <div class="navbar">
+        <div class="navbar-left">
+            <p id="navbar-left-p">HS <span style="vertical-align: -3px ; margin-left: -3px;">&bull;</span> </p>
+        </div>
+        <div class="navbar-right">
+            <a id="navbar-right-a" href="index.html">Home </a>
+            <a id="navbar-right-a" href="About.html">About </a>
+            <a id="navbar-right-a" href="Learning..html">Learning </a>
+            <a id="navbar-right-a" href="Assignments.html">Assignment </a>
+            <a id="navbar-right-b" href="#">Contact </a>
+        </div>
+    </div>
+
+    <section>
+
+        <div class="herosection-sticker">
+            <p id="herosection-sticker-p">SAY HELLO</p>
+        </div>
+        <div class="about-head">
+            <p class="about-head-p">LET'S <span>CONNECT</span></p>
+        </div>
+        <div class="about-text">
+            <p class="about-text-p">Feedback, advice or a collaboration idea? Reach me through <br> GitHub.</p>
+        </div>
+
+        <!-- button -->
+
+        <div class="button">
+            <a href="https://github.com/HijaziShahid" target="_blank"><button
+                    class="btn">github.com/HijaziShahid</button></a>
+        </div>
+
+        <!-- card -->
+
+        <div class="card">
+            <div class="card1">
+                <p class="card1-headp">GitHub</p>
+                <p class="card1-textp">My repositories and course assignments, all in one <br> place. </p>
+            </div>
+            <div class="card2">
+                <p class="card2-headp">Open to</p>
+                <p class="card2-textp"><span>&rarr;</span>Feedback on my work </p>
+                <p class="card2-textp"><span>&rarr;</span>Collaboration on small projects </p>
+                <p class="card2-textp"><span>&rarr;</span>Advice and learning opportunities </p>
+            </div>
+        </div>
+
+        <!-- button -->
+
+        <div class="button2">
+            <a href="https://wa.me/9203002187577" target="_blank"><button class="btn2">Whatsapp</button></a>
+        </div>
+        <div class="button3">
+            <a href="https://www.instagram.com/hijazishahid?mdxt=cDlvZDRzcjVnZDM3" target="_blank"><button
+                    class="btn3">Instagram</button></a>
+        </div>
+        <div class="button4">
+            <a href="mailto:hijazishahid00@gamil.com" target="_blank"><button class="btn4">Email</button></a>
+        </div>
+
+
+
+    </section>
+
+
+
+    <footer>
+        <hr>
+        <p id="footer"> · © 2026 Hijazi Shahid · </p>
+    </footer>
+</body>
+
+</html>
